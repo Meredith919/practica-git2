@@ -4,16 +4,15 @@ const mensaje = document.getElementById('mensaje');
 form.addEventListener('submit', (event) => {
   event.preventDefault();
 
-  const nombre = document.getElementById('nombre').value.trim();
-  const edad = document.getElementById('edad').value.trim();
-  const telefono = document.getElementById('telefono').value.trim();
+  const usuario = document.getElementById('usuario').value.trim();
+  const contraseña = document.getElementById('contraseña').value.trim();
 
-  if (!nombre || !edad || !telefono) {
+  if (!usuario || !contraseña) {
     mensaje.textContent = 'Por favor completa todos los campos.';
     mensaje.style.color = '#d72b2b';
     return;
   }
 
-  mensaje.textContent = `¡Hola ${nombre}! Tu edad es ${edad} y tu teléfono es ${telefono}.`; 
+  mensaje.textContent = `¡Hola ${usuario}! Has iniciado sesión correctamente.`; 
   mensaje.style.color = '#0b7d3f';
 });
